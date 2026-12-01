@@ -41,7 +41,7 @@ function fillTable(id, rows, columns, emptyText) {
   }
 }
 
-const PAGE_SIZE = 10; // expenses shown per page
+const PAGE_SIZE = 5; // expenses shown per page
 let allExpenses = [];
 let page = 1;
 

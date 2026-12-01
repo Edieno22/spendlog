@@ -13,9 +13,7 @@ async function start() {
   const expenses = client.db(dbName).collection('expenses');
   await expenses.createIndex({ date: 1 });
 
-  const app = createApp(expenses, (text) => Decimal128.fromString(text));
-  app.listen(port, () => console.log(`SpendLog running at http://localhost:${port}`));
-}
+ 
 
 start().catch((err) => {
   console.error('Could not start SpendLog:', err.message);

@@ -4,7 +4,10 @@ header { background: #14532d; color: #fff; padding: 20px 16px; text-align: cente
 header h1, header p { margin: 0; }
 main { max-width: 960px; margin: 0 auto; padding: 16px; }
 section { background: #fff; border: 1px solid #dde4e1; border-radius: 10px; padding: 16px; margin-bottom: 16px; }
-h2 { margin-top: 0; }
+h2 {  margin-top: 0;
+    text-align: left;
+    display: block;
+    width: 100%; }
 form { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end; }
 label { display: flex; flex-direction: column; gap: 4px; flex: 1 1 150px; font-size: 14px; }
 input, button { font: inherit; padding: 8px 10px; border-radius: 6px; border: 1px solid #b8c4bf; }
